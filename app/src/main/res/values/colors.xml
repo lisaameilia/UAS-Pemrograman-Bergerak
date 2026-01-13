@@ -1,0 +1,13 @@
+<resources>
+    <color name="white">#FFFFFFFF</color>
+        <color name="green_100">#DFF7E6</color>
+        <color name="green_200">#BDEECC</color>
+        <color name="green_300">#8EE0A6</color>
+        <color name="green_400">#5FD17F</color>
+        <color name="green_600">#1AA24D</color>
+        <color name="green_700">#128A41</color>
+        <color name="green_800">#0E6F35</color>
+        <color name="green_900">#0A5227</color>
+
+
+</resources>

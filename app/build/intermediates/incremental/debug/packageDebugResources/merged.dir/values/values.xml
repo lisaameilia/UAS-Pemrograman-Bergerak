@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_100">#DFF7E6</color>
+    <color name="green_200">#BDEECC</color>
+    <color name="green_300">#8EE0A6</color>
+    <color name="green_400">#5FD17F</color>
+    <color name="green_600">#1AA24D</color>
+    <color name="green_700">#128A41</color>
+    <color name="green_800">#0E6F35</color>
+    <color name="green_900">#0A5227</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">modul5</string>
+    <style name="Theme.Modul5" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+</resources>
