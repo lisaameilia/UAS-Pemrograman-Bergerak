@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_second.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_second.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_finance_discount.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_finance_discount.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_finance_installment.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_finance_installment.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_finance_home.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_finance_home.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_finance_tax.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_finance_tax.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_first.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_first.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_activity_finance.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/activity_finance.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_third.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_third.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/layout_fragment_fourth.xml.flat",
+        "source": "com.example.modul6.app-main-33:/layout/fragment_fourth.xml"
+    },
+    {
+        "merged": "com.example.modul6.app-merged_res-31:/drawable_bg_blue_gradient.xml.flat",
+        "source": "com.example.modul6.app-main-33:/drawable/bg_blue_gradient.xml"
+    }
+]
